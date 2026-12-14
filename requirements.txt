@@ -1,0 +1,9 @@
+langgraph
+langgraph-checkpoint-sqlite
+langchain-core
+langchain-groq
+langchain-tavily
+wikipedia
+python-dotenv
+streamlit
+tzdata
