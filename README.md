@@ -71,3 +71,8 @@ tools.py   all 6 tools
 main.py    CLI chat
 app.py     Streamlit UI (bonus)
 ```
+## Notes on behavior
+- Chat memory is stored per thread ID. Notes are shared across all threads.
+- After about 16 messages, older messages are replaced by a short summary
+  (bonus feature), so the agent may recall very old details only approximately.
+- Save and delete note actions always ask for approval (y/n) first.
